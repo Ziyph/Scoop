@@ -12,6 +12,7 @@ Currently, this bucket offers the following programs:
 - [AccentColorizer](https://github.com/WinExperiments/AccentColorizer)
 - [aria2-next](https://github.com/AnInsomniacy/aria2-next)
 - [Corsair iCUE](https://www.corsair.com/icue)
+- [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop)
 - [Equibop](https://github.com/Equicord/Equibop)
 - [Froststrap](https://github.com/Froststrap/Froststrap)
 - [hok](https://github.com/maboloshi/hok)
