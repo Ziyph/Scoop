@@ -26,3 +26,4 @@ Currently, this bucket offers the following programs:
 - [Wabbajack](https://github.com/wabbajack-tools/wabbajack)
 - [Windhawk](https://github.com/ramensoftware/windhawk)
 - [WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter)
+- [Yapfast](https://github.com/yapfast/yapfast)
