@@ -15,6 +15,7 @@ Currently, this bucket offers the following programs:
 - [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop)
 - [Equibop](https://github.com/Equicord/Equibop)
 - [Froststrap](https://github.com/Froststrap/Froststrap)
+- [Gloam](https://github.com/halideworks/gloam)
 - [hok](https://github.com/maboloshi/hok)
 - [iloader](https://github.com/nab138/iloader)
 - [masir](https://github.com/LGUG2Z/masir)
