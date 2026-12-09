@@ -24,7 +24,9 @@
         ]
     ],
     "post_install": "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/nab138/iloader"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
