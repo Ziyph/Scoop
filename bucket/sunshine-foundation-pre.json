@@ -1,6 +1,6 @@
 {
-    "version": "2026.1202.61647",
-    "description": "Foundation Sunshine: a Sunshine fork, the self-hosted game stream host for Moonlight, with HDR, virtual displays and a reworked control panel.",
+    "version": "2026.1211.74522",
+    "description": "Foundation Sunshine: a Sunshine fork, the self-hosted game stream host for Moonlight, with HDR, virtual displays and a reworked control panel. Tracks the latest GitHub release, including pre-releases.",
     "homepage": "https://github.com/AlkaidLab/foundation-sunshine",
     "license": "GPL-3.0-only",
     "notes": [
@@ -11,15 +11,15 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1202.61647.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1202.Portable-x64.zip",
-            "hash": "3213241ffac0404e175babf41fca24ad18be1120c9998a44a24f242cc08e3c88"
+            "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1211.74522.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1211.Portable-x64.zip",
+            "hash": "b40025ed8ac7971509edb29b78cc81a93ff8abd35ff82338eb48fc71e8db62bf"
         }
     },
     "extract_dir": "Sunshine",
     "persist": "config",
     "checkver": {
-        "url": "https://api.github.com/repos/AlkaidLab/foundation-sunshine/releases/latest",
-        "jsonpath": "$.tag_name",
+        "url": "https://api.github.com/repos/AlkaidLab/foundation-sunshine/releases",
+        "jsonpath": "$[0].tag_name",
         "regex": "v(\\d+\\.\\d+\\.\\d+)"
     },
     "autoupdate": {
