@@ -14,6 +14,7 @@ Currently, this bucket offers the following programs:
 - [Corsair iCUE](https://www.corsair.com/icue)
 - [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop)
 - [Equibop](https://github.com/Equicord/Equibop)
+- [Foundation Sunshine](https://github.com/AlkaidLab/foundation-sunshine)
 - [Froststrap](https://github.com/Froststrap/Froststrap)
 - [Geist](https://github.com/vercel/geist-font)
 - [gloam](https://github.com/halideworks/gloam)

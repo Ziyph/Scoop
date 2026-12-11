@@ -1,0 +1,32 @@
+{
+    "version": "2026.1202.61647",
+    "description": "Foundation Sunshine: a Sunshine fork, the self-hosted game stream host for Moonlight, with HDR, virtual displays and a reworked control panel.",
+    "homepage": "https://github.com/AlkaidLab/foundation-sunshine",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "From an elevated prompt, run once in '$dir\\scripts': install-service.bat, autostart-service.bat and add-firewall-rule.bat, plus install-vdd.bat for the virtual display and install-gamepad.bat for gamepads.",
+        "The service starts Sunshine at sign-in and lets it capture UAC prompts. It runs from 'current', so updates take effect when it restarts.",
+        "Configure it at https://localhost:47990. Its settings live in '$persist_dir\\config'.",
+        "Before 'scoop uninstall', run '$dir\\scripts\\uninstall-service.bat' elevated."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1202.61647.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1202.Portable-x64.zip",
+            "hash": "3213241ffac0404e175babf41fca24ad18be1120c9998a44a24f242cc08e3c88"
+        }
+    },
+    "extract_dir": "Sunshine",
+    "persist": "config",
+    "checkver": {
+        "url": "https://api.github.com/repos/AlkaidLab/foundation-sunshine/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v(\\d+\\.\\d+\\.\\d+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v$version.%E6%9D%82%E9%B1%BC/Sunshine.v$majorVersion.$minorVersion.Portable-x64.zip"
+            }
+        }
+    }
+}
