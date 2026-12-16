@@ -24,6 +24,7 @@ Currently, this bucket offers the following programs:
 - [masir](https://github.com/LGUG2Z/masir)
 - [Modrinth App](https://github.com/modrinth/code/tree/main/apps/app)
 - [NVIDIA Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector)
+- [Optimum](https://github.com/StratumServer/Optimum)
 - [Serein](https://github.com/ViceVerse-cz/Serein)
 - [Sonora](https://github.com/sonorahq/sonora)
 - [Vortex Mod Manager](https://www.nexusmods.com/vortex)
