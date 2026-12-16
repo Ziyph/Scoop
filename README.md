@@ -18,6 +18,7 @@ Currently, this bucket offers the following programs:
 - [Froststrap](https://github.com/Froststrap/Froststrap)
 - [Geist](https://github.com/vercel/geist-font)
 - [gloam](https://github.com/halideworks/gloam)
+- [GruntLauncher](https://github.com/renarin-kholin/gruntlauncher)
 - [hok](https://github.com/maboloshi/hok)
 - [iloader](https://github.com/nab138/iloader)
 - [masir](https://github.com/LGUG2Z/masir)
