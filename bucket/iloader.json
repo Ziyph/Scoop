@@ -23,7 +23,7 @@
             "iloader"
         ]
     ],
-    "post_install": "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "post_install": "Remove-Item -Path \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
     "checkver": {
         "github": "https://github.com/nab138/iloader"
     },

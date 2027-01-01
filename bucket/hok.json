@@ -1,8 +1,11 @@
 {
     "version": "0.4.1",
-    "description": "Hok is a CLI implementation of Scoop in Rust",
+    "description": "Scoop-compatible package manager for the command line, written in Rust.",
     "homepage": "https://github.com/maboloshi/hok",
-    "license": "Apache-2.0",
+    "license": {
+        "identifier": "Apache-2.0",
+        "url": "https://github.com/maboloshi/hok/blob/main/LICENSE"
+    },
     "architecture": {
         "64bit": {
             "url": "https://github.com/maboloshi/hok/releases/download/v0.4.1/hok.exe",
