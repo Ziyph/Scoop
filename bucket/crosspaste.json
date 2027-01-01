@@ -6,24 +6,41 @@
         "identifier": "AGPL-3.0-only",
         "url": "https://github.com/CrossPaste/crosspaste-desktop/blob/main/LICENSE"
     },
+    "notes": [
+        "Settings and clipboard history live in Scoop's persist folder (via CROSSPASTE_USER_DATA_DIR). Existing data is copied from %USERPROFILE%\\.crosspaste on first install.",
+        "Start CrossPaste from the Start menu before using the 'crosspaste' command, which can't start it by itself with a custom data folder."
+    ],
     "architecture": {
         "64bit": {
             "url": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/3.0.1.3231/crosspaste-3.0.1-3231-windows-amd64.zip",
             "hash": "788a7f181fdd3ca7725d076cee78c8763b3e723a4a3bc46a5f58ed2035fb5110"
+        },
+        "arm64": {
+            "url": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/3.0.1.3231/crosspaste-3.0.1-3231-windows-arm64.zip",
+            "hash": "bd6fe148284cf4f4a05322d8a1edf81934e9b3af9acbe246bdc50fde9f2c71cf"
         }
     },
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\data\") -and (Test-Path \"$env:USERPROFILE\\.crosspaste\")) {",
+        "    Copy-Item \"$env:USERPROFILE\\.crosspaste\" \"$dir\\data\" -Recurse -Force -ErrorAction Stop",
+        "}"
+    ],
     "bin": [
         [
             "app\\bin\\crosspaste-cli.exe",
             "crosspaste"
         ]
     ],
+    "env_set": {
+        "CROSSPASTE_USER_DATA_DIR": "$dir\\data"
+    },
     "shortcuts": [
         [
             "bin\\CrossPaste.exe",
             "CrossPaste"
         ]
     ],
+    "persist": "data",
     "checkver": {
         "github": "https://github.com/CrossPaste/crosspaste-desktop"
     },
@@ -31,6 +48,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/$version/crosspaste-$matchHead-$buildVersion-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/CrossPaste/crosspaste-desktop/releases/download/$version/crosspaste-$matchHead-$buildVersion-windows-arm64.zip"
             }
         }
     }

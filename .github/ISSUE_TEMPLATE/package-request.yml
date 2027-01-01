@@ -12,13 +12,13 @@ body:
 - type: checkboxes
   attributes:
     label: Criteria
-    description: For a package to be acceptable in this bucket, it should be
+    description: For a package to be acceptable in this bucket, all of these should be true.
     options:
-    - label: Criteria 1
+    - label: It isn't available in an official Scoop bucket
       required: true
-    - label: Criteria 2
+    - label: It has a public, direct download link for Windows
       required: true
-    - label: Criteria 3
+    - label: It is actively maintained
       required: true
 - type: input
   attributes:
